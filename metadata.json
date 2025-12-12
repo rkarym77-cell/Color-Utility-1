@@ -1,0 +1,7 @@
+{
+  "name": "Color Utility 1",
+  "description": "Color Utility is the definitive, lightning-fast color palette generator engineered for designers, creators, and professionals striving for visual harmony. This ultra-intuitive tool allows users to instantly generate beautiful, coordinated palettes simply by pressing the spacebar, or to explore an extensive library containing millions of popular community-generated schemes. Beyond generation, Color Utility functions as a comprehensive toolkit, providing features to extract colors from images, check accessibility compliance, and preview color combinations on real design mockups. The platform ensures an organized and seamless workflow, enabling users to organize their work into projects and export palettes effortlessly across all major platforms, apps, and plugins. Furthermore, the experience is now enhanced and simplified with the integration of powerful AI features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
